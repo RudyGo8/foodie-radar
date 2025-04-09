@@ -1,0 +1,30 @@
+sky:
+  datasource:
+    driver-class-name: com.mysql.cj.jdbc.Driver
+    host: localhost
+    port: 3306
+    database: sky_take_out
+    username: root
+    password: 123456
+
+
+  alioss:
+    endpoint: oss-cn-shanghai.aliyuncs.com
+    access-key-id: LTAI5tGF4WReD2mgf51Echup
+    access-key-secret: h0oq2C7XpYGWs785AvtEvmFuRZslkm
+    bucket-name: bucket-robot01
+
+  redis:
+    host: 127.0.0.1
+    port: 6379
+    password: 123456
+    database: 0
+
+  wechat:
+    appid: wxb5e6bb87dc95e3b2
+    secret: a7947eedb8de893374e83237349fecd1
+
+  file:
+    upload-dir: F:\Java_all\Java_Demos\demo2_cangqiong\sky-take-out\sky-server\images\  # 本地存储绝对路径（示例）
+    access-url: /images/                     # 前端访问静态资源的URL
+    base-url: http://localhost:8080
